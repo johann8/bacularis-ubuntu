@@ -1,13 +1,13 @@
 #!/bin/bash
 
 # set variables
-D_IMAGE_VERSION=7.2.0
+D_IMAGE_VERSION=7.2.1
 D_IMAGE_TAG=ubuntu
 BASE_IMAGE="ubuntu:noble"
 UBUNTU_VERSION=24.04
 
 PHP_VERSION=8.3
-BACULARIS_VERSION=7.2.0
+BACULARIS_VERSION=7.2.1
 BACULA_VERSION=15.0.3
 
 # create build docker image
